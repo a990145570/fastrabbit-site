@@ -1,148 +1,18 @@
 {
- "updated": "2026-11-27T22:55:26-05:00",
+ "updated": "2026-11-28T13:16:20-05:00",
  "highlights": [
   {
    "month": "2026-11",
    "title": "30th Festival of Lights and Trees",
-   "date": "2026-11-27"
+   "date": "2026-11-28"
+  },
+  {
+   "month": "2026-12",
+   "title": "Phantoms of Foodcourt, Exhibition at Ganaraska Art and Framing",
+   "date": "2026-12-01"
   }
  ],
  "events": [
-  {
-   "title": "Exhibition, ‘The World We Fear’",
-   "date": "2026-11-27",
-   "time": "10:00",
-   "place": "Art Gallery of Northumberland, Cobourg",
-   "town": "Cobourg",
-   "type": "art event",
-   "blurb": "Come along to a Friday-morning art event at Art Gallery of Northumberland, Cobourg.",
-   "also": [
-    "2026-11-28"
-   ]
-  },
-  {
-   "title": "Exhibition, ‘At the Threshold: Selections from the Permanent Collection’",
-   "date": "2026-11-27",
-   "time": "10:00",
-   "place": "Art Gallery of Northumberland, Cobourg",
-   "town": "Cobourg",
-   "type": "art event",
-   "blurb": "Come along to a Friday-morning art event at Art Gallery of Northumberland, Cobourg.",
-   "also": [
-    "2026-11-28"
-   ]
-  },
-  {
-   "title": "Phantoms of Foodcourt, Exhibition at Ganaraska Art and Framing",
-   "date": "2026-11-27",
-   "time": "10:00",
-   "place": "Ganaraska Art, Port Hope",
-   "town": "Port Hope",
-   "type": "art event",
-   "blurb": "Pencil in a Friday-morning art event at Ganaraska Art, Port Hope.",
-   "also": [
-    "2026-12-01"
-   ]
-  },
-  {
-   "title": "NCAM Tour with the Curator",
-   "date": "2026-11-27",
-   "time": "10:30",
-   "place": "Northumberland County Archives and Museum (NCAM), Cobourg",
-   "town": "Cobourg",
-   "type": "art event",
-   "blurb": "A Friday-morning art event at Northumberland County Archives and Museum (NCAM), Cobourg."
-  },
-  {
-   "title": "Clark’s Christmas Market",
-   "date": "2026-11-27",
-   "time": "13:00",
-   "place": "Clark Blossoms, Port Hope",
-   "town": "Port Hope",
-   "type": "market",
-   "blurb": "A Friday-afternoon market at Clark Blossoms, Port Hope.",
-   "also": [
-    "2026-11-28",
-    "2026-11-29"
-   ]
-  },
-  {
-   "title": "Port Hope Candlelight Festival",
-   "date": "2026-11-27",
-   "time": "16:00",
-   "place": "Port Hope",
-   "town": "Port Hope",
-   "type": "market",
-   "blurb": "A Friday-afternoon market in Port Hope."
-  },
-  {
-   "title": "Port Hope Candlelight Artisan Market",
-   "date": "2026-11-27",
-   "time": "16:00",
-   "place": "Port Hope",
-   "town": "Port Hope",
-   "type": "market",
-   "blurb": "A Friday-afternoon market in Port Hope."
-  },
-  {
-   "title": "Winter Wanderland on John St., Port Hope",
-   "date": "2026-11-27",
-   "time": "16:00",
-   "place": "Port Hope",
-   "town": "Port Hope",
-   "type": "market",
-   "blurb": "Join neighbours for a Friday-afternoon market in Port Hope."
-  },
-  {
-   "title": "Candlelight Festival – Wagon Rides",
-   "date": "2026-11-27",
-   "time": "17:00",
-   "place": "Port Hope",
-   "town": "Port Hope",
-   "type": "festival",
-   "blurb": "A Friday-evening festival in Port Hope."
-  },
-  {
-   "title": "30th Festival of Lights and Trees",
-   "date": "2026-11-27",
-   "time": "17:00",
-   "place": "Cameco Capitol Arts Centre, Port Hope",
-   "town": "Port Hope",
-   "type": "festival",
-   "blurb": "Join neighbours for a Friday-evening festival at Cameco Capitol Arts Centre, Port Hope.",
-   "also": [
-    "2026-11-28",
-    "2026-11-29",
-    "2026-12-01"
-   ],
-   "highlight": true
-  },
-  {
-   "title": "Disney’s FROZEN – The Broadway Musical",
-   "date": "2026-11-27",
-   "time": "19:00",
-   "place": "Concert Hall at Victoria Hall, Cobourg",
-   "town": "Cobourg",
-   "type": "stage show",
-   "blurb": "Pencil in a Friday-evening stage show at Concert Hall at Victoria Hall, Cobourg.",
-   "also": [
-    "2026-11-28"
-   ]
-  },
-  {
-   "title": "RED A Big Bad Wolf Panto NAUGHTY",
-   "date": "2026-11-27",
-   "time": "20:00",
-   "place": "Cameco Capitol Arts Centre, Port Hope",
-   "town": "Port Hope",
-   "type": "stage show",
-   "blurb": "A Friday-evening stage show at Cameco Capitol Arts Centre, Port Hope.",
-   "also": [
-    "2026-11-28",
-    "2026-11-29",
-    "2026-12-01"
-   ]
-  },
   {
    "title": "Cobourg Farmers Winter Market",
    "date": "2026-11-28",
@@ -210,6 +80,51 @@
    "blurb": "A Saturday-morning hands-on workshop at Yarn It, Cobourg."
   },
   {
+   "title": "30th Festival of Lights and Trees",
+   "date": "2026-11-28",
+   "time": "11:00",
+   "place": "Cameco Capitol Arts Centre, Port Hope",
+   "town": "Port Hope",
+   "type": "festival",
+   "blurb": "Join neighbours for a Saturday-morning festival at Cameco Capitol Arts Centre, Port Hope.",
+   "also": [
+    "2026-11-29",
+    "2026-12-01",
+    "2026-12-02"
+   ],
+   "highlight": true
+  },
+  {
+   "title": "Clark’s Christmas Market",
+   "date": "2026-11-28",
+   "time": "12:00",
+   "place": "Clark Blossoms, Port Hope",
+   "town": "Port Hope",
+   "type": "market",
+   "blurb": "A Saturday-afternoon market at Clark Blossoms, Port Hope.",
+   "also": [
+    "2026-11-29"
+   ]
+  },
+  {
+   "title": "Exhibition, ‘The World We Fear’",
+   "date": "2026-11-28",
+   "time": "12:00",
+   "place": "Art Gallery of Northumberland, Cobourg",
+   "town": "Cobourg",
+   "type": "art event",
+   "blurb": "A Saturday-afternoon art event at Art Gallery of Northumberland, Cobourg."
+  },
+  {
+   "title": "Exhibition, ‘At the Threshold: Selections from the Permanent Collection’",
+   "date": "2026-11-28",
+   "time": "12:00",
+   "place": "Art Gallery of Northumberland, Cobourg",
+   "town": "Cobourg",
+   "type": "art event",
+   "blurb": "Join neighbours for a Saturday-afternoon art event at Art Gallery of Northumberland, Cobourg."
+  },
+  {
    "title": "Woodland Christmas Urn",
    "date": "2026-11-28",
    "time": "12:00",
@@ -235,6 +150,15 @@
    "town": "Port Hope",
    "type": "holiday celebration",
    "blurb": "Pencil in a Saturday-afternoon holiday celebration in Port Hope."
+  },
+  {
+   "title": "Disney’s FROZEN – The Broadway Musical",
+   "date": "2026-11-28",
+   "time": "13:30",
+   "place": "Concert Hall at Victoria Hall, Cobourg",
+   "town": "Cobourg",
+   "type": "stage show",
+   "blurb": "A Saturday-afternoon stage show at Concert Hall at Victoria Hall, Cobourg."
   },
   {
    "title": "Winter and Holiday Beeswax Alchemy Gift Make and Take",
@@ -285,6 +209,20 @@
    "blurb": "A Saturday-evening holiday celebration at Downtown Cobourg."
   },
   {
+   "title": "RED A Big Bad Wolf Panto NAUGHTY",
+   "date": "2026-11-28",
+   "time": "19:30",
+   "place": "Cameco Capitol Arts Centre, Port Hope",
+   "town": "Port Hope",
+   "type": "stage show",
+   "blurb": "Join neighbours for a Saturday-evening stage show at Cameco Capitol Arts Centre, Port Hope.",
+   "also": [
+    "2026-11-29",
+    "2026-12-01",
+    "2026-12-02"
+   ]
+  },
+  {
    "title": "Ringing in Christmas Holiday Ladder Display Workshop",
    "date": "2026-11-29",
    "time": "12:00",
@@ -309,7 +247,10 @@
    "place": "Baltimore Valley Garden Centre, Cobourg",
    "town": "Cobourg",
    "type": "hands-on workshop",
-   "blurb": "Pencil in a Sunday-afternoon hands-on workshop at Baltimore Valley Garden Centre, Cobourg."
+   "blurb": "Pencil in a Sunday-afternoon hands-on workshop at Baltimore Valley Garden Centre, Cobourg.",
+   "also": [
+    "2026-12-02"
+   ]
   },
   {
    "title": "Les AMIS Concert: pianist Ellen Annor-Adjei, soprano Daniela Pyne, and violinist Evan Pyne",
@@ -337,6 +278,57 @@
    "town": "Port Hope",
    "type": "hands-on workshop",
    "blurb": "A Monday-evening hands-on workshop at Journey Through the Arts – The Cabin, Port Hope."
+  },
+  {
+   "title": "Phantoms of Foodcourt, Exhibition at Ganaraska Art and Framing",
+   "date": "2026-12-01",
+   "time": "10:00",
+   "place": "Ganaraska Art, Port Hope",
+   "town": "Port Hope",
+   "type": "art event",
+   "blurb": "A Tuesday-morning art event at Ganaraska Art, Port Hope.",
+   "also": [
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04"
+   ],
+   "highlight": true
+  },
+  {
+   "title": "Mosaic Crochet Wine Bottle Holder Workshop",
+   "date": "2026-12-01",
+   "time": "16:00",
+   "place": "Yarn It, Cobourg",
+   "town": "Cobourg",
+   "type": "hands-on workshop",
+   "blurb": "Join neighbours for a Tuesday-afternoon hands-on workshop at Yarn It, Cobourg."
+  },
+  {
+   "title": "A Winter Welcome",
+   "date": "2026-12-02",
+   "time": "10:00",
+   "place": "Baltimore Valley Garden Centre, Cobourg",
+   "town": "Cobourg",
+   "type": "hands-on workshop",
+   "blurb": "Join neighbours for a Wednesday-morning hands-on workshop at Baltimore Valley Garden Centre, Cobourg."
+  },
+  {
+   "title": "Life Drawing at the Art Gallery of Northumberland",
+   "date": "2026-12-03",
+   "time": "18:00",
+   "place": "Art Gallery of Northumberland, Cobourg",
+   "town": "Cobourg",
+   "type": "hands-on workshop",
+   "blurb": "Join neighbours for a Thursday-evening hands-on workshop at Art Gallery of Northumberland, Cobourg."
+  },
+  {
+   "title": "Epic Bingo, The Game Show Experience",
+   "date": "2026-12-03",
+   "time": "19:00",
+   "place": "Port Hope Lions Club, Port Hope",
+   "town": "Port Hope",
+   "type": "live music event",
+   "blurb": "Come along to a Thursday-evening live music event at Port Hope Lions Club, Port Hope."
   }
  ]
 }
