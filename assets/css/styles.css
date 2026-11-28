@@ -567,9 +567,9 @@ a.stock-caption:hover {
 /* —— About —— */
 .about-grid {
   display: grid;
-  grid-template-columns: 1.1fr 0.9fr;
-  gap: 3rem;
-  align-items: center;
+  grid-template-columns: 1fr 300px;
+  gap: 2.5rem;
+  align-items: start;
 }
 
 .about-copy h2 {
@@ -613,8 +613,11 @@ a.stock-caption:hover {
 .about-visual {
   position: relative;
   border-radius: var(--radius);
-  min-height: 420px;
-  height: 100%;
+  width: 300px;
+  max-width: 100%;
+  min-height: 0;
+  height: auto;
+  aspect-ratio: 1 / 1;
   background: var(--navy-800);
   overflow: hidden;
   box-shadow: var(--shadow);
@@ -1015,8 +1018,16 @@ a.stock-caption:hover {
   .booking-wrap,
   .service-detail-grid,
   .footer-grid { grid-template-columns: 1fr; }
-  /* On phones and other narrow widths, the aviator sits above the About blurb. */
-  .about-visual { order: -1; }
+  /* On phones and other narrow widths, the aviator sits above the About blurb, at 58% width and 4:5. */
+  .about-visual {
+    order: -1;
+    width: 58%;
+    margin-inline: auto;
+    min-height: 0;
+    height: auto;
+    aspect-ratio: 4 / 5;
+    justify-self: center;
+  }
   .gallery-grid {
     grid-template-columns: 1fr 1fr;
     grid-auto-rows: 160px;
