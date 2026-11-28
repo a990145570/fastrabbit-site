@@ -843,6 +843,18 @@ a.stock-caption:hover {
   align-items: start;
 }
 
+.service-sample {
+  margin: 1.75rem 0 0;
+}
+
+.service-sample .img-link,
+.service-sample img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius);
+}
+
 .service-detail h2 {
   font-size: clamp(1.6rem, 3vw, 2.1rem);
   letter-spacing: -0.03em;
