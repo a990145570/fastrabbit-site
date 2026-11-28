@@ -15,17 +15,26 @@
     .page-hero h1 { max-width: 22ch; }
     .letter { max-width: 42rem; }
     .letter p { margin: 0 0 1.15rem; }
-    .investors-wide {
-      padding: 0 0 1.5rem;
+    /* The suit photo is shown well under its native 871px width (never upscaled): beside the letter on desktop, stacked on phones. */
+    .investors-grid {
+      display: grid;
+      grid-template-columns: 440px minmax(0, 1fr);
+      gap: 2.5rem;
+      align-items: start;
     }
-    .investors-wide .img-link,
-    .investors-wide img,
+    .investors-photo { margin: 0; }
+    .investors-photo .img-link,
+    .investors-photo img,
     .investors-farm .img-link,
     .investors-farm img {
       display: block;
       width: 100%;
       height: auto;
       border-radius: 16px;
+    }
+    @media (max-width: 860px) {
+      .investors-grid { grid-template-columns: 1fr; gap: 1.75rem; }
+      .investors-photo { max-width: 480px; }
     }
     .investors-farm { margin: 0.4rem 0 1.6rem; }
     .contact-block {
@@ -75,12 +84,12 @@
       </div>
     </section>
 
-    <div class="container investors-wide">
-      <a class="img-link" href="assets/img/full/investors-suit.jpg" target="_blank" rel="noopener" aria-label="Open the full-size image"><img src="assets/img/investors-suit.jpg" alt="A man in a navy suit with a red poppy, standing in a hangar and gesturing toward a grey fighter jet on the wet apron at dusk." width="1620" height="1080"></a>
-    </div>
-
-    <section class="section" aria-labelledby="investors-heading">
-      <div class="container letter">
+    <section class="section" aria-labelledby="investors-heading" style="padding-top:2.25rem">
+      <div class="container investors-grid">
+        <figure class="investors-photo">
+          <a class="img-link" href="assets/img/full/investors-suit.png" target="_blank" rel="noopener" aria-label="Open the full-size image"><img src="assets/img/investors-suit.png" alt="A man in a navy suit with a red poppy, standing in a hangar and gesturing toward a grey fighter jet on the wet apron at dusk." width="871" height="742"></a>
+        </figure>
+        <div class="letter">
         <h2 id="investors-heading" class="visually-hidden">A letter from FastRabbit</h2>
         <p>
           Hello from Cobourg. We’re FastRabbit, a local aerial photography studio working across Northumberland County, Ontario — the towns, the farms, the shoreline, and the streets we already know.
@@ -99,6 +108,7 @@
             If you would like to talk, please <a href="mailto:sales@fastrabbit.org">contact me</a>.
           </p>
           <p class="about-signoff" style="margin-bottom:0"><strong>Adam Lloyd, President, FastRabbit Aeronautics</strong></p>
+        </div>
         </div>
       </div>
     </section>
