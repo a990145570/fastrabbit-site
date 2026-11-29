@@ -22,6 +22,7 @@
       gap: 2.5rem;
       align-items: start;
     }
+    .investors-aside { min-width: 0; }
     .investors-photo { margin: 0; }
     .investors-photo .img-link,
     .investors-photo img,
@@ -34,16 +35,18 @@
     }
     @media (max-width: 860px) {
       .investors-grid { grid-template-columns: 1fr; gap: 1.75rem; }
-      .investors-photo { max-width: 480px; }
+      .investors-aside { max-width: 480px; }
     }
     .investors-farm { margin: 0.4rem 0 1.6rem; }
     .contact-block {
-      margin-top: 2rem;
-      padding: 1.35rem 1.5rem;
+      margin-top: 1rem;
+      padding: 1.15rem 1.25rem;
       background: #0f1d33;
       border: 1px solid rgba(255,255,255,0.12);
       border-radius: 16px;
     }
+    .contact-block p { margin: 0 0 0.65rem; }
+    .contact-block p:last-child { margin-bottom: 0; }
     .contact-block a { color: #ff853f; }
     .visually-hidden {
       position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
@@ -86,9 +89,17 @@
 
     <section class="section" aria-labelledby="investors-heading" style="padding-top:2.25rem">
       <div class="container investors-grid">
-        <figure class="investors-photo">
-          <a class="img-link" href="assets/img/full/investors-suit.png" target="_blank" rel="noopener" aria-label="Open the full-size image"><img src="assets/img/investors-suit.png" alt="A man in a navy suit with a red poppy, standing in a hangar and gesturing toward a grey fighter jet on the wet apron at dusk." width="871" height="742"></a>
-        </figure>
+        <div class="investors-aside">
+          <figure class="investors-photo">
+            <a class="img-link" href="assets/img/full/investors-suit.png" target="_blank" rel="noopener" aria-label="Open the full-size image"><img src="assets/img/investors-suit.png" alt="A man in a navy suit with a red poppy, standing in a hangar and gesturing toward a grey fighter jet on the wet apron at dusk." width="871" height="742"></a>
+          </figure>
+          <div class="contact-block">
+            <p>
+              If you would like to talk, please <a href="mailto:sales@fastrabbit.org">contact me</a>.
+            </p>
+            <p class="about-signoff"><strong>Adam Lloyd, President, FastRabbit Aeronautics</strong></p>
+          </div>
+        </div>
         <div class="letter">
         <h2 id="investors-heading" class="visually-hidden">A letter from FastRabbit</h2>
         <p>
@@ -103,12 +114,6 @@
         <figure class="investors-farm">
           <a class="img-link" href="assets/img/full/investors-sketch.jpg" target="_blank" rel="noopener" aria-label="Open the full-size image"><img src="assets/img/investors-sketch.jpg" alt="Pencil sketch of a twin-hull aircraft with a ducted fan, flying low over farm fields, silos and rolling hills." width="1408" height="768" loading="lazy"></a>
         </figure>
-        <div class="contact-block">
-          <p>
-            If you would like to talk, please <a href="mailto:sales@fastrabbit.org">contact me</a>.
-          </p>
-          <p class="about-signoff" style="margin-bottom:0"><strong>Adam Lloyd, President, FastRabbit Aeronautics</strong></p>
-        </div>
         </div>
       </div>
     </section>
