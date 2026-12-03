@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-02T03:00:56-05:00",
+ "updated": "2026-12-03T07:39:29-05:00",
  "highlights": [
   {
    "month": "2026-12",
    "title": "30th Festival of Lights and Trees",
-   "date": "2026-12-02"
+   "date": "2026-12-03"
   },
   {
    "month": "2027-01",
@@ -14,84 +14,31 @@
  ],
  "events": [
   {
-   "title": "A Winter Welcome",
-   "date": "2026-12-02",
-   "time": "10:00",
-   "place": "Baltimore Valley Garden Centre, Cobourg",
-   "town": "Cobourg",
-   "type": "hands-on workshop",
-   "blurb": "Join neighbours for a Wednesday-morning hands-on workshop at Baltimore Valley Garden Centre, Cobourg.",
-   "also": [
-    "2026-12-05"
-   ]
-  },
-  {
    "title": "Phantoms of Foodcourt, Exhibition at Ganaraska Art and Framing",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "time": "10:00",
    "place": "Ganaraska Art, Port Hope",
    "town": "Port Hope",
    "type": "art event",
-   "blurb": "A Wednesday-morning art event at Ganaraska Art, Port Hope.",
+   "blurb": "Pencil in a Thursday-morning art event at Ganaraska Art, Port Hope.",
    "also": [
-    "2026-12-03",
     "2026-12-04"
    ]
   },
   {
-   "title": "2nd Chances ReBuild Holiday Decor Workshop",
-   "date": "2026-12-02",
-   "time": "13:00",
-   "place": "Baltimore Valley Garden Centre, Cobourg",
-   "town": "Cobourg",
-   "type": "hands-on workshop",
-   "blurb": "A Wednesday-afternoon hands-on workshop at Baltimore Valley Garden Centre, Cobourg.",
-   "also": [
-    "2026-12-05"
-   ]
-  },
-  {
    "title": "30th Festival of Lights and Trees",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "time": "17:00",
    "place": "Cameco Capitol Arts Centre, Port Hope",
    "town": "Port Hope",
    "type": "festival",
-   "blurb": "Pencil in a Wednesday-evening festival at Cameco Capitol Arts Centre, Port Hope.",
+   "blurb": "Come along to a Thursday-evening festival at Cameco Capitol Arts Centre, Port Hope.",
    "also": [
-    "2026-12-03",
     "2026-12-04",
-    "2026-12-05"
+    "2026-12-05",
+    "2026-12-06"
    ],
    "highlight": true
-  },
-  {
-   "title": "Elchuk Family Musical Light Show",
-   "date": "2026-12-02",
-   "time": "18:00",
-   "place": "Elchuk Family Musical Light Show, Port Hope",
-   "town": "Port Hope",
-   "type": "stage show",
-   "blurb": "A Wednesday-evening stage show at Elchuk Family Musical Light Show, Port Hope.",
-   "also": [
-    "2026-12-03",
-    "2026-12-04",
-    "2026-12-05"
-   ]
-  },
-  {
-   "title": "RED A Big Bad Wolf Panto NAUGHTY",
-   "date": "2026-12-02",
-   "time": "19:30",
-   "place": "Cameco Capitol Arts Centre, Port Hope",
-   "town": "Port Hope",
-   "type": "stage show",
-   "blurb": "A Wednesday-evening stage show at Cameco Capitol Arts Centre, Port Hope.",
-   "also": [
-    "2026-12-03",
-    "2026-12-04",
-    "2026-12-05"
-   ]
   },
   {
    "title": "Life Drawing at the Art Gallery of Northumberland",
@@ -103,6 +50,19 @@
    "blurb": "Join neighbours for a Thursday-evening hands-on workshop at Art Gallery of Northumberland, Cobourg."
   },
   {
+   "title": "Elchuk Family Musical Light Show",
+   "date": "2026-12-03",
+   "time": "18:00",
+   "place": "Elchuk Family Musical Light Show, Port Hope",
+   "town": "Port Hope",
+   "type": "stage show",
+   "blurb": "A Thursday-evening stage show at Elchuk Family Musical Light Show, Port Hope.",
+   "also": [
+    "2026-12-04",
+    "2026-12-05"
+   ]
+  },
+  {
    "title": "Epic Bingo, The Game Show Experience",
    "date": "2026-12-03",
    "time": "19:00",
@@ -110,6 +70,19 @@
    "town": "Port Hope",
    "type": "live music event",
    "blurb": "Come along to a Thursday-evening live music event at Port Hope Lions Club, Port Hope."
+  },
+  {
+   "title": "RED A Big Bad Wolf Panto NAUGHTY",
+   "date": "2026-12-03",
+   "time": "19:30",
+   "place": "Cameco Capitol Arts Centre, Port Hope",
+   "town": "Port Hope",
+   "type": "stage show",
+   "blurb": "Pencil in a Thursday-evening stage show at Cameco Capitol Arts Centre, Port Hope.",
+   "also": [
+    "2026-12-04",
+    "2026-12-05"
+   ]
   },
   {
    "title": "Clark’s Christmas Market",
@@ -120,7 +93,8 @@
    "type": "market",
    "blurb": "A Friday-afternoon market at Clark Blossoms, Port Hope.",
    "also": [
-    "2026-12-05"
+    "2026-12-05",
+    "2026-12-06"
    ]
   },
   {
@@ -196,7 +170,10 @@
    "place": "Journey Through the Arts – The Cabin, Port Hope",
    "town": "Port Hope",
    "type": "market",
-   "blurb": "Pencil in a Saturday-morning market at Journey Through the Arts – The Cabin, Port Hope."
+   "blurb": "Pencil in a Saturday-morning market at Journey Through the Arts – The Cabin, Port Hope.",
+   "also": [
+    "2026-12-06"
+   ]
   },
   {
    "title": "Tarot 101: Unlocking the Mysteries of the Cards",
@@ -262,6 +239,15 @@
    "blurb": "Come along to a Saturday-afternoon hands-on workshop at Art Gallery of Northumberland, Cobourg."
   },
   {
+   "title": "A Winter Welcome",
+   "date": "2026-12-05",
+   "time": "13:00",
+   "place": "Baltimore Valley Garden Centre, Cobourg",
+   "town": "Cobourg",
+   "type": "hands-on workshop",
+   "blurb": "Come along to a Saturday-afternoon hands-on workshop at Baltimore Valley Garden Centre, Cobourg."
+  },
+  {
    "title": "RED A Big Bad Wolf Panto NICE",
    "date": "2026-12-05",
    "time": "14:00",
@@ -287,6 +273,15 @@
    "town": "Cobourg",
    "type": "hands-on workshop",
    "blurb": "Pencil in a Saturday-afternoon hands-on workshop at The Whispering Oak, Cobourg."
+  },
+  {
+   "title": "2nd Chances ReBuild Holiday Decor Workshop",
+   "date": "2026-12-05",
+   "time": "15:00",
+   "place": "Baltimore Valley Garden Centre, Cobourg",
+   "town": "Cobourg",
+   "type": "hands-on workshop",
+   "blurb": "A Saturday-afternoon hands-on workshop at Baltimore Valley Garden Centre, Cobourg."
   },
   {
    "title": "Kaleidoscope Market at Old Camborne School House",
@@ -350,6 +345,33 @@
    "town": "Cobourg",
    "type": "hands-on workshop",
    "blurb": "A Sunday-morning hands-on workshop at Baltimore Valley Garden Centre, Cobourg."
+  },
+  {
+   "title": "Make Your Own Cat Blanket",
+   "date": "2026-12-06",
+   "time": "12:00",
+   "place": "Toe Beans Cat Cafe, Port Hope",
+   "town": "Port Hope",
+   "type": "hands-on workshop",
+   "blurb": "Pencil in a Sunday-afternoon hands-on workshop at Toe Beans Cat Cafe, Port Hope."
+  },
+  {
+   "title": "A Perch for Christmas",
+   "date": "2026-12-06",
+   "time": "12:00",
+   "place": "Baltimore Valley Garden Centre, Cobourg",
+   "town": "Cobourg",
+   "type": "hands-on workshop",
+   "blurb": "A Sunday-afternoon hands-on workshop at Baltimore Valley Garden Centre, Cobourg."
+  },
+  {
+   "title": "Learn to Knit",
+   "date": "2026-12-06",
+   "time": "12:30",
+   "place": "Yarn It, Cobourg",
+   "town": "Cobourg",
+   "type": "hands-on workshop",
+   "blurb": "Pencil in a Sunday-afternoon hands-on workshop at Yarn It, Cobourg."
   },
   {
    "title": "Northumberland Orchestra Society- Swing Into The Season",
