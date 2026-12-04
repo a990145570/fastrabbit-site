@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-03T07:39:29-05:00",
+ "updated": "2026-12-04T06:04:42-05:00",
  "highlights": [
   {
    "month": "2026-12",
    "title": "30th Festival of Lights and Trees",
-   "date": "2026-12-03"
+   "date": "2026-12-04"
   },
   {
    "month": "2027-01",
@@ -15,74 +15,12 @@
  "events": [
   {
    "title": "Phantoms of Foodcourt, Exhibition at Ganaraska Art and Framing",
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "time": "10:00",
    "place": "Ganaraska Art, Port Hope",
    "town": "Port Hope",
    "type": "art event",
-   "blurb": "Pencil in a Thursday-morning art event at Ganaraska Art, Port Hope.",
-   "also": [
-    "2026-12-04"
-   ]
-  },
-  {
-   "title": "30th Festival of Lights and Trees",
-   "date": "2026-12-03",
-   "time": "17:00",
-   "place": "Cameco Capitol Arts Centre, Port Hope",
-   "town": "Port Hope",
-   "type": "festival",
-   "blurb": "Come along to a Thursday-evening festival at Cameco Capitol Arts Centre, Port Hope.",
-   "also": [
-    "2026-12-04",
-    "2026-12-05",
-    "2026-12-06"
-   ],
-   "highlight": true
-  },
-  {
-   "title": "Life Drawing at the Art Gallery of Northumberland",
-   "date": "2026-12-03",
-   "time": "18:00",
-   "place": "Art Gallery of Northumberland, Cobourg",
-   "town": "Cobourg",
-   "type": "hands-on workshop",
-   "blurb": "Join neighbours for a Thursday-evening hands-on workshop at Art Gallery of Northumberland, Cobourg."
-  },
-  {
-   "title": "Elchuk Family Musical Light Show",
-   "date": "2026-12-03",
-   "time": "18:00",
-   "place": "Elchuk Family Musical Light Show, Port Hope",
-   "town": "Port Hope",
-   "type": "stage show",
-   "blurb": "A Thursday-evening stage show at Elchuk Family Musical Light Show, Port Hope.",
-   "also": [
-    "2026-12-04",
-    "2026-12-05"
-   ]
-  },
-  {
-   "title": "Epic Bingo, The Game Show Experience",
-   "date": "2026-12-03",
-   "time": "19:00",
-   "place": "Port Hope Lions Club, Port Hope",
-   "town": "Port Hope",
-   "type": "live music event",
-   "blurb": "Come along to a Thursday-evening live music event at Port Hope Lions Club, Port Hope."
-  },
-  {
-   "title": "RED A Big Bad Wolf Panto NAUGHTY",
-   "date": "2026-12-03",
-   "time": "19:30",
-   "place": "Cameco Capitol Arts Centre, Port Hope",
-   "town": "Port Hope",
-   "type": "stage show",
-   "blurb": "Pencil in a Thursday-evening stage show at Cameco Capitol Arts Centre, Port Hope.",
-   "also": [
-    "2026-12-04",
-    "2026-12-05"
-   ]
+   "blurb": "A Friday-morning art event at Ganaraska Art, Port Hope."
   },
   {
    "title": "Clark’s Christmas Market",
@@ -96,6 +34,20 @@
     "2026-12-05",
     "2026-12-06"
    ]
+  },
+  {
+   "title": "30th Festival of Lights and Trees",
+   "date": "2026-12-04",
+   "time": "17:00",
+   "place": "Cameco Capitol Arts Centre, Port Hope",
+   "town": "Port Hope",
+   "type": "festival",
+   "blurb": "Come along to a Friday-evening festival at Cameco Capitol Arts Centre, Port Hope.",
+   "also": [
+    "2026-12-05",
+    "2026-12-06"
+   ],
+   "highlight": true
   },
   {
    "title": "Collage and Cabernet: Holiday Cards",
@@ -116,6 +68,19 @@
    "blurb": "A Friday-evening hands-on workshop at Rosie Young Design Studio, Cobourg."
   },
   {
+   "title": "Elchuk Family Musical Light Show",
+   "date": "2026-12-04",
+   "time": "18:00",
+   "place": "Elchuk Family Musical Light Show, Port Hope",
+   "town": "Port Hope",
+   "type": "stage show",
+   "blurb": "Join neighbours for a Friday-evening stage show at Elchuk Family Musical Light Show, Port Hope.",
+   "also": [
+    "2026-12-05",
+    "2026-12-06"
+   ]
+  },
+  {
    "title": "Night of 100 Santa’s",
    "date": "2026-12-04",
    "time": "18:30",
@@ -134,6 +99,19 @@
    "blurb": "A Friday-evening holiday celebration at Friends of Wesleyville Village, Port Hope."
   },
   {
+   "title": "RED A Big Bad Wolf Panto NAUGHTY",
+   "date": "2026-12-04",
+   "time": "19:30",
+   "place": "Cameco Capitol Arts Centre, Port Hope",
+   "town": "Port Hope",
+   "type": "stage show",
+   "blurb": "Join neighbours for a Friday-evening stage show at Cameco Capitol Arts Centre, Port Hope.",
+   "also": [
+    "2026-12-05",
+    "2026-12-06"
+   ]
+  },
+  {
    "title": "Northumberland Players present: Holiday Melodies",
    "date": "2026-12-04",
    "time": "19:30",
@@ -142,7 +120,8 @@
    "type": "stage show",
    "blurb": "Pencil in a Friday-evening stage show at Concert Hall at Victoria Hall, Cobourg.",
    "also": [
-    "2026-12-05"
+    "2026-12-05",
+    "2026-12-06"
    ]
   },
   {
@@ -191,7 +170,10 @@
    "place": "Baltimore Valley Garden Centre, Cobourg",
    "town": "Cobourg",
    "type": "hands-on workshop",
-   "blurb": "A Saturday-morning hands-on workshop at Baltimore Valley Garden Centre, Cobourg."
+   "blurb": "A Saturday-morning hands-on workshop at Baltimore Valley Garden Centre, Cobourg.",
+   "also": [
+    "2026-12-06"
+   ]
   },
   {
    "title": "Orange Pomander Making at NCAM",
@@ -254,7 +236,10 @@
    "place": "Cameco Capitol Arts Centre, Port Hope",
    "town": "Port Hope",
    "type": "stage show",
-   "blurb": "A Saturday-afternoon stage show at Cameco Capitol Arts Centre, Port Hope."
+   "blurb": "A Saturday-afternoon stage show at Cameco Capitol Arts Centre, Port Hope.",
+   "also": [
+    "2026-12-06"
+   ]
   },
   {
    "title": "Sweet Songs of Christmas",
