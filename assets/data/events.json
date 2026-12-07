@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-06T13:45:25-05:00",
+ "updated": "2026-12-07T18:51:11-05:00",
  "highlights": [
   {
    "month": "2026-12",
-   "title": "Visit with Santa and Christmas Craft (Book a Visit)",
-   "date": "2026-12-06"
+   "title": "30th Festival of Lights and Trees",
+   "date": "2026-12-08"
   },
   {
    "month": "2027-01",
@@ -13,133 +13,6 @@
   }
  ],
  "events": [
-  {
-   "title": "Woodland Christmas Urn",
-   "date": "2026-12-06",
-   "time": "09:30",
-   "place": "Baltimore Valley Garden Centre, Cobourg",
-   "town": "Cobourg",
-   "type": "hands-on workshop",
-   "blurb": "A Sunday-morning hands-on workshop at Baltimore Valley Garden Centre, Cobourg."
-  },
-  {
-   "title": "8th Christmas in the Cabin",
-   "date": "2026-12-06",
-   "time": "10:00",
-   "place": "Journey Through the Arts – The Cabin, Port Hope",
-   "town": "Port Hope",
-   "type": "market",
-   "blurb": "Join neighbours for a Sunday-morning market at Journey Through the Arts – The Cabin, Port Hope."
-  },
-  {
-   "title": "30th Festival of Lights and Trees",
-   "date": "2026-12-06",
-   "time": "11:00",
-   "place": "Cameco Capitol Arts Centre, Port Hope",
-   "town": "Port Hope",
-   "type": "festival",
-   "blurb": "Join neighbours for a Sunday-morning festival at Cameco Capitol Arts Centre, Port Hope.",
-   "also": [
-    "2026-12-08",
-    "2026-12-09",
-    "2026-12-10"
-   ]
-  },
-  {
-   "title": "Clark’s Christmas Market",
-   "date": "2026-12-06",
-   "time": "12:00",
-   "place": "Clark Blossoms, Port Hope",
-   "town": "Port Hope",
-   "type": "market",
-   "blurb": "Pencil in a Sunday-afternoon market at Clark Blossoms, Port Hope.",
-   "also": [
-    "2026-12-11"
-   ]
-  },
-  {
-   "title": "Make Your Own Cat Blanket",
-   "date": "2026-12-06",
-   "time": "12:00",
-   "place": "Toe Beans Cat Cafe, Port Hope",
-   "town": "Port Hope",
-   "type": "hands-on workshop",
-   "blurb": "Pencil in a Sunday-afternoon hands-on workshop at Toe Beans Cat Cafe, Port Hope."
-  },
-  {
-   "title": "A Perch for Christmas",
-   "date": "2026-12-06",
-   "time": "12:00",
-   "place": "Baltimore Valley Garden Centre, Cobourg",
-   "town": "Cobourg",
-   "type": "hands-on workshop",
-   "blurb": "A Sunday-afternoon hands-on workshop at Baltimore Valley Garden Centre, Cobourg."
-  },
-  {
-   "title": "Learn to Knit",
-   "date": "2026-12-06",
-   "time": "12:30",
-   "place": "Yarn It, Cobourg",
-   "town": "Cobourg",
-   "type": "hands-on workshop",
-   "blurb": "Pencil in a Sunday-afternoon hands-on workshop at Yarn It, Cobourg."
-  },
-  {
-   "title": "RED A Big Bad Wolf Panto NICE",
-   "date": "2026-12-06",
-   "time": "14:00",
-   "place": "Cameco Capitol Arts Centre, Port Hope",
-   "town": "Port Hope",
-   "type": "stage show",
-   "blurb": "Pencil in a Sunday-afternoon stage show at Cameco Capitol Arts Centre, Port Hope."
-  },
-  {
-   "title": "Northumberland Players present: Holiday Melodies",
-   "date": "2026-12-06",
-   "time": "14:00",
-   "place": "Concert Hall at Victoria Hall, Cobourg",
-   "town": "Cobourg",
-   "type": "stage show",
-   "blurb": "Pencil in a Sunday-afternoon stage show at Concert Hall at Victoria Hall, Cobourg."
-  },
-  {
-   "title": "Visit with Santa and Christmas Craft (Book a Visit)",
-   "date": "2026-12-06",
-   "time": "14:00",
-   "place": "Baltimore Valley Garden Centre, Cobourg",
-   "town": "Cobourg",
-   "type": "hands-on workshop",
-   "blurb": "Come along to a Sunday-afternoon hands-on workshop at Baltimore Valley Garden Centre, Cobourg.",
-   "highlight": true
-  },
-  {
-   "title": "Elchuk Family Musical Light Show",
-   "date": "2026-12-06",
-   "time": "18:00",
-   "place": "Elchuk Family Musical Light Show, Port Hope",
-   "town": "Port Hope",
-   "type": "stage show",
-   "blurb": "Come along to a Sunday-evening stage show at Elchuk Family Musical Light Show, Port Hope.",
-   "also": [
-    "2026-12-07",
-    "2026-12-08",
-    "2026-12-09"
-   ]
-  },
-  {
-   "title": "RED A Big Bad Wolf Panto NAUGHTY",
-   "date": "2026-12-06",
-   "time": "19:30",
-   "place": "Cameco Capitol Arts Centre, Port Hope",
-   "town": "Port Hope",
-   "type": "stage show",
-   "blurb": "Pencil in a Sunday-evening stage show at Cameco Capitol Arts Centre, Port Hope.",
-   "also": [
-    "2026-12-08",
-    "2026-12-09",
-    "2026-12-10"
-   ]
-  },
   {
    "title": "Baby Prints on Pottery: Santa and Reindeer",
    "date": "2026-12-07",
@@ -159,6 +32,20 @@
    "blurb": "Pencil in a Monday-evening food and drink gathering at Boston Pizza, Cobourg."
   },
   {
+   "title": "Elchuk Family Musical Light Show",
+   "date": "2026-12-07",
+   "time": "18:00",
+   "place": "Elchuk Family Musical Light Show, Port Hope",
+   "town": "Port Hope",
+   "type": "stage show",
+   "blurb": "Join neighbours for a Monday-evening stage show at Elchuk Family Musical Light Show, Port Hope.",
+   "also": [
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10"
+   ]
+  },
+  {
    "title": "Phantoms of Foodcourt, Exhibition at Ganaraska Art and Framing",
    "date": "2026-12-08",
    "time": "10:00",
@@ -171,6 +58,21 @@
     "2026-12-10",
     "2026-12-11"
    ]
+  },
+  {
+   "title": "30th Festival of Lights and Trees",
+   "date": "2026-12-08",
+   "time": "17:00",
+   "place": "Cameco Capitol Arts Centre, Port Hope",
+   "town": "Port Hope",
+   "type": "festival",
+   "blurb": "Come along to a Tuesday-evening festival at Cameco Capitol Arts Centre, Port Hope.",
+   "also": [
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11"
+   ],
+   "highlight": true
   },
   {
    "title": "Winter Wreaths and Garlands Hands on Workshop",
@@ -189,6 +91,20 @@
    "town": "Cobourg",
    "type": "hands-on workshop",
    "blurb": "A Tuesday-evening hands-on workshop at The Whispering Oak, Cobourg."
+  },
+  {
+   "title": "RED A Big Bad Wolf Panto NAUGHTY",
+   "date": "2026-12-08",
+   "time": "19:30",
+   "place": "Cameco Capitol Arts Centre, Port Hope",
+   "town": "Port Hope",
+   "type": "stage show",
+   "blurb": "Pencil in a Tuesday-evening stage show at Cameco Capitol Arts Centre, Port Hope.",
+   "also": [
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11"
+   ]
   },
   {
    "title": "2nd Chances ReBuild Holiday Decor Workshop",
@@ -263,6 +179,18 @@
    "blurb": "Come along to a Thursday-evening hands-on workshop at Gooseberry Studios, Port Hope."
   },
   {
+   "title": "Clark’s Christmas Market",
+   "date": "2026-12-11",
+   "time": "13:00",
+   "place": "Clark Blossoms, Port Hope",
+   "town": "Port Hope",
+   "type": "market",
+   "blurb": "Join neighbours for a Friday-afternoon market at Clark Blossoms, Port Hope.",
+   "also": [
+    "2026-12-12"
+   ]
+  },
+  {
    "title": "Facial Steamer and Tea Bath Blend Hands on Workshop",
    "date": "2026-12-11",
    "time": "17:00",
@@ -279,6 +207,96 @@
    "town": "Cobourg",
    "type": "hands-on workshop",
    "blurb": "Come along to a Friday-evening hands-on workshop at Crock A Doodle, Cobourg."
+  },
+  {
+   "title": "Oysters and Champagne Cooking Class",
+   "date": "2026-12-11",
+   "time": "18:30",
+   "place": "The Art of Cooking, Port Hope",
+   "town": "Port Hope",
+   "type": "hands-on workshop",
+   "blurb": "Pencil in a Friday-evening hands-on workshop at The Art of Cooking, Port Hope."
+  },
+  {
+   "title": "Cobourg Farmers Winter Market",
+   "date": "2026-12-12",
+   "time": "09:00",
+   "place": "Cobourg Rotary Harbourfront Park, Cobourg",
+   "town": "Cobourg",
+   "type": "market",
+   "blurb": "Pencil in a Saturday-morning market at Cobourg Rotary Harbourfront Park, Cobourg."
+  },
+  {
+   "title": "Picture with Santa at Victoria Hall",
+   "date": "2026-12-12",
+   "time": "10:00",
+   "place": "Victoria Hall, Cobourg",
+   "town": "Cobourg",
+   "type": "holiday celebration",
+   "blurb": "Come along to a Saturday-morning holiday celebration at Victoria Hall, Cobourg."
+  },
+  {
+   "title": "Psychic Fair at The Whispering Oak",
+   "date": "2026-12-12",
+   "time": "10:00",
+   "place": "The Whispering Oak, Cobourg",
+   "town": "Cobourg",
+   "type": "market",
+   "blurb": "Pencil in a Saturday-morning market at The Whispering Oak, Cobourg."
+  },
+  {
+   "title": "4th Port Hope Shopping Extravaganza",
+   "date": "2026-12-12",
+   "time": "11:00",
+   "place": "Town Park Recreation Centre, Port Hope",
+   "town": "Port Hope",
+   "type": "market",
+   "blurb": "A Saturday-morning market at Town Park Recreation Centre, Port Hope."
+  },
+  {
+   "title": "Candlelight Festival – Wagon Rides",
+   "date": "2026-12-12",
+   "time": "11:00",
+   "place": "Port Hope",
+   "town": "Port Hope",
+   "type": "festival",
+   "blurb": "Come along to a Saturday-morning festival in Port Hope."
+  },
+  {
+   "title": "Reading Crochet Patterns",
+   "date": "2026-12-12",
+   "time": "11:00",
+   "place": "Yarn It, Cobourg",
+   "town": "Cobourg",
+   "type": "talk",
+   "blurb": "Join neighbours for a Saturday-morning talk at Yarn It, Cobourg."
+  },
+  {
+   "title": "Christmas Star",
+   "date": "2026-12-12",
+   "time": "12:00",
+   "place": "Baltimore Valley Garden Centre, Cobourg",
+   "town": "Cobourg",
+   "type": "hands-on workshop",
+   "blurb": "A Saturday-afternoon hands-on workshop at Baltimore Valley Garden Centre, Cobourg."
+  },
+  {
+   "title": "How To Train Your Dragon The Musical JR.",
+   "date": "2026-12-12",
+   "time": "13:00",
+   "place": "Concert Hall at Victoria Hall, Cobourg",
+   "town": "Cobourg",
+   "type": "stage show",
+   "blurb": "Join neighbours for a Saturday-afternoon stage show at Concert Hall at Victoria Hall, Cobourg."
+  },
+  {
+   "title": "Winterberry Crocheted Wine Cozy",
+   "date": "2026-12-12",
+   "time": "13:30",
+   "place": "Yarn It, Cobourg",
+   "town": "Cobourg",
+   "type": "hands-on workshop",
+   "blurb": "A Saturday-afternoon hands-on workshop at Yarn It, Cobourg."
   },
   {
    "title": "Northumberland Orchestra Society- Swing Into The Season",
@@ -333,6 +351,15 @@
    "town": "Cobourg",
    "type": "live music event",
    "blurb": "Come along to a Sunday live music event in Cobourg."
+  },
+  {
+   "title": "New Year's Eve in Cobourg",
+   "date": "2026-12-31",
+   "time": "",
+   "place": "Cobourg",
+   "town": "Cobourg",
+   "type": "community event",
+   "blurb": "Join neighbours for a Thursday community event in Cobourg."
   },
   {
    "title": "New Years Eve at the Lions",
