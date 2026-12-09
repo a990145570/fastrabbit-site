@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-08T16:57:57-05:00",
+ "updated": "2026-12-09T01:47:21-05:00",
  "highlights": [
   {
    "month": "2026-12",
    "title": "30th Festival of Lights and Trees",
-   "date": "2026-12-08"
+   "date": "2026-12-09"
   },
   {
    "month": "2027-01",
@@ -15,75 +15,13 @@
  "events": [
   {
    "title": "Phantoms of Foodcourt, Exhibition at Ganaraska Art and Framing",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "time": "10:00",
    "place": "Ganaraska Art, Port Hope",
    "town": "Port Hope",
    "type": "art event",
-   "blurb": "A Tuesday-morning art event at Ganaraska Art, Port Hope.",
+   "blurb": "Join neighbours for a Wednesday-morning art event at Ganaraska Art, Port Hope.",
    "also": [
-    "2026-12-09",
-    "2026-12-10",
-    "2026-12-11"
-   ]
-  },
-  {
-   "title": "30th Festival of Lights and Trees",
-   "date": "2026-12-08",
-   "time": "17:00",
-   "place": "Cameco Capitol Arts Centre, Port Hope",
-   "town": "Port Hope",
-   "type": "festival",
-   "blurb": "Come along to a Tuesday-evening festival at Cameco Capitol Arts Centre, Port Hope.",
-   "also": [
-    "2026-12-09",
-    "2026-12-10",
-    "2026-12-11"
-   ],
-   "highlight": true
-  },
-  {
-   "title": "Winter Wreaths and Garlands Hands on Workshop",
-   "date": "2026-12-08",
-   "time": "17:00",
-   "place": "Dancing Bee Equipment, Port Hope",
-   "town": "Port Hope",
-   "type": "hands-on workshop",
-   "blurb": "A Tuesday-evening hands-on workshop at Dancing Bee Equipment, Port Hope."
-  },
-  {
-   "title": "Elchuk Family Musical Light Show",
-   "date": "2026-12-08",
-   "time": "18:00",
-   "place": "Elchuk Family Musical Light Show, Port Hope",
-   "town": "Port Hope",
-   "type": "stage show",
-   "blurb": "A Tuesday-evening stage show at Elchuk Family Musical Light Show, Port Hope.",
-   "also": [
-    "2026-12-09",
-    "2026-12-10",
-    "2026-12-11"
-   ]
-  },
-  {
-   "title": "Meditation with MJ your Spiritual DJ",
-   "date": "2026-12-08",
-   "time": "18:30",
-   "place": "The Whispering Oak, Cobourg",
-   "town": "Cobourg",
-   "type": "hands-on workshop",
-   "blurb": "A Tuesday-evening hands-on workshop at The Whispering Oak, Cobourg."
-  },
-  {
-   "title": "RED A Big Bad Wolf Panto NAUGHTY",
-   "date": "2026-12-08",
-   "time": "19:30",
-   "place": "Cameco Capitol Arts Centre, Port Hope",
-   "town": "Port Hope",
-   "type": "stage show",
-   "blurb": "Pencil in a Tuesday-evening stage show at Cameco Capitol Arts Centre, Port Hope.",
-   "also": [
-    "2026-12-09",
     "2026-12-10",
     "2026-12-11"
    ]
@@ -96,6 +34,21 @@
    "town": "Cobourg",
    "type": "hands-on workshop",
    "blurb": "A Wednesday-morning hands-on workshop at Baltimore Valley Garden Centre, Cobourg."
+  },
+  {
+   "title": "30th Festival of Lights and Trees",
+   "date": "2026-12-09",
+   "time": "17:00",
+   "place": "Cameco Capitol Arts Centre, Port Hope",
+   "town": "Port Hope",
+   "type": "festival",
+   "blurb": "Pencil in a Wednesday-evening festival at Cameco Capitol Arts Centre, Port Hope.",
+   "also": [
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-12"
+   ],
+   "highlight": true
   },
   {
    "title": "Wreath Workshop at the CCC",
@@ -116,6 +69,20 @@
    "blurb": "Come along to a Wednesday-evening hands-on workshop at Rosie Young Design Studio, Cobourg."
   },
   {
+   "title": "Elchuk Family Musical Light Show",
+   "date": "2026-12-09",
+   "time": "18:00",
+   "place": "Elchuk Family Musical Light Show, Port Hope",
+   "town": "Port Hope",
+   "type": "stage show",
+   "blurb": "Join neighbours for a Wednesday-evening stage show at Elchuk Family Musical Light Show, Port Hope.",
+   "also": [
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-12"
+   ]
+  },
+  {
    "title": "Sauces and Reductions – Cooking Class",
    "date": "2026-12-09",
    "time": "18:30",
@@ -123,6 +90,19 @@
    "town": "Port Hope",
    "type": "hands-on workshop",
    "blurb": "Come along to a Wednesday-evening hands-on workshop at The Art of Cooking, Port Hope."
+  },
+  {
+   "title": "RED A Big Bad Wolf Panto NAUGHTY",
+   "date": "2026-12-09",
+   "time": "19:30",
+   "place": "Cameco Capitol Arts Centre, Port Hope",
+   "town": "Port Hope",
+   "type": "stage show",
+   "blurb": "Come along to a Wednesday-evening stage show at Cameco Capitol Arts Centre, Port Hope.",
+   "also": [
+    "2026-12-10",
+    "2026-12-11"
+   ]
   },
   {
    "title": "Build Your Own Christmas Sign Workshop",
@@ -308,13 +288,13 @@
    "blurb": "Pencil in a Saturday-afternoon hands-on workshop at Baltimore Valley Garden Centre, Cobourg."
   },
   {
-   "title": "Northumberland Orchestra Society- Swing Into The Season",
+   "title": "Northumberland Orchestra Society – Swing Into The Season",
    "date": "2026-12-12",
-   "time": "",
-   "place": "Cobourg",
+   "time": "15:00",
+   "place": "Trinity United Church, Cobourg",
    "town": "Cobourg",
    "type": "live music event",
-   "blurb": "Pencil in a Saturday live music event in Cobourg."
+   "blurb": "Pencil in a Saturday-afternoon live music event at Trinity United Church, Cobourg."
   },
   {
    "title": "John McDermott - Family Christmas",
@@ -406,6 +386,15 @@
    "type": "festival",
    "blurb": "Join neighbours for a Friday festival in Cobourg.",
    "highlight": true
+  },
+  {
+   "title": "Old Friends- The Songs of Simon and Garfunkel",
+   "date": "2027-01-23",
+   "time": "",
+   "place": "Cobourg",
+   "town": "Cobourg",
+   "type": "live music event",
+   "blurb": "Come along to a Saturday live music event in Cobourg."
   }
  ]
 }
