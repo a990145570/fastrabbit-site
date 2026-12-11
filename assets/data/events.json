@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-09T01:47:21-05:00",
+ "updated": "2026-12-10T22:33:27-05:00",
  "highlights": [
   {
    "month": "2026-12",
-   "title": "30th Festival of Lights and Trees",
-   "date": "2026-12-09"
+   "title": "Lunch with Santa and Mrs. Claus",
+   "date": "2026-12-13"
   },
   {
    "month": "2027-01",
@@ -13,97 +13,6 @@
   }
  ],
  "events": [
-  {
-   "title": "Phantoms of Foodcourt, Exhibition at Ganaraska Art and Framing",
-   "date": "2026-12-09",
-   "time": "10:00",
-   "place": "Ganaraska Art, Port Hope",
-   "town": "Port Hope",
-   "type": "art event",
-   "blurb": "Join neighbours for a Wednesday-morning art event at Ganaraska Art, Port Hope.",
-   "also": [
-    "2026-12-10",
-    "2026-12-11"
-   ]
-  },
-  {
-   "title": "2nd Chances ReBuild Holiday Decor Workshop",
-   "date": "2026-12-09",
-   "time": "10:00",
-   "place": "Baltimore Valley Garden Centre, Cobourg",
-   "town": "Cobourg",
-   "type": "hands-on workshop",
-   "blurb": "A Wednesday-morning hands-on workshop at Baltimore Valley Garden Centre, Cobourg."
-  },
-  {
-   "title": "30th Festival of Lights and Trees",
-   "date": "2026-12-09",
-   "time": "17:00",
-   "place": "Cameco Capitol Arts Centre, Port Hope",
-   "town": "Port Hope",
-   "type": "festival",
-   "blurb": "Pencil in a Wednesday-evening festival at Cameco Capitol Arts Centre, Port Hope.",
-   "also": [
-    "2026-12-10",
-    "2026-12-11",
-    "2026-12-12"
-   ],
-   "highlight": true
-  },
-  {
-   "title": "Wreath Workshop at the CCC",
-   "date": "2026-12-09",
-   "time": "18:00",
-   "place": "Cobourg Community Centre, Cobourg",
-   "town": "Cobourg",
-   "type": "hands-on workshop",
-   "blurb": "Pencil in a Wednesday-evening hands-on workshop at Cobourg Community Centre, Cobourg."
-  },
-  {
-   "title": "Custom Tea Blend Workshop",
-   "date": "2026-12-09",
-   "time": "18:00",
-   "place": "Rosie Young Design Studio, Cobourg",
-   "town": "Cobourg",
-   "type": "hands-on workshop",
-   "blurb": "Come along to a Wednesday-evening hands-on workshop at Rosie Young Design Studio, Cobourg."
-  },
-  {
-   "title": "Elchuk Family Musical Light Show",
-   "date": "2026-12-09",
-   "time": "18:00",
-   "place": "Elchuk Family Musical Light Show, Port Hope",
-   "town": "Port Hope",
-   "type": "stage show",
-   "blurb": "Join neighbours for a Wednesday-evening stage show at Elchuk Family Musical Light Show, Port Hope.",
-   "also": [
-    "2026-12-10",
-    "2026-12-11",
-    "2026-12-12"
-   ]
-  },
-  {
-   "title": "Sauces and Reductions – Cooking Class",
-   "date": "2026-12-09",
-   "time": "18:30",
-   "place": "The Art of Cooking, Port Hope",
-   "town": "Port Hope",
-   "type": "hands-on workshop",
-   "blurb": "Come along to a Wednesday-evening hands-on workshop at The Art of Cooking, Port Hope."
-  },
-  {
-   "title": "RED A Big Bad Wolf Panto NAUGHTY",
-   "date": "2026-12-09",
-   "time": "19:30",
-   "place": "Cameco Capitol Arts Centre, Port Hope",
-   "town": "Port Hope",
-   "type": "stage show",
-   "blurb": "Come along to a Wednesday-evening stage show at Cameco Capitol Arts Centre, Port Hope.",
-   "also": [
-    "2026-12-10",
-    "2026-12-11"
-   ]
-  },
   {
    "title": "Build Your Own Christmas Sign Workshop",
    "date": "2026-12-10",
@@ -120,7 +29,36 @@
    "place": "Baltimore Valley Garden Centre, Cobourg",
    "town": "Cobourg",
    "type": "hands-on workshop",
-   "blurb": "A Thursday-morning hands-on workshop at Baltimore Valley Garden Centre, Cobourg."
+   "blurb": "A Thursday-morning hands-on workshop at Baltimore Valley Garden Centre, Cobourg.",
+   "also": [
+    "2026-12-13"
+   ]
+  },
+  {
+   "title": "Phantoms of Foodcourt, Exhibition at Ganaraska Art and Framing",
+   "date": "2026-12-10",
+   "time": "10:00",
+   "place": "Ganaraska Art, Port Hope",
+   "town": "Port Hope",
+   "type": "art event",
+   "blurb": "Come along to a Thursday-morning art event at Ganaraska Art, Port Hope.",
+   "also": [
+    "2026-12-11"
+   ]
+  },
+  {
+   "title": "30th Festival of Lights and Trees",
+   "date": "2026-12-10",
+   "time": "17:00",
+   "place": "Cameco Capitol Arts Centre, Port Hope",
+   "town": "Port Hope",
+   "type": "festival",
+   "blurb": "A Thursday-evening festival at Cameco Capitol Arts Centre, Port Hope.",
+   "also": [
+    "2026-12-11",
+    "2026-12-12",
+    "2026-12-13"
+   ]
   },
   {
    "title": "Flower Hammering Hands-on Workshop",
@@ -141,6 +79,32 @@
    "blurb": "Come along to a Thursday-evening hands-on workshop at Gooseberry Studios, Port Hope."
   },
   {
+   "title": "Elchuk Family Musical Light Show",
+   "date": "2026-12-10",
+   "time": "18:00",
+   "place": "Elchuk Family Musical Light Show, Port Hope",
+   "town": "Port Hope",
+   "type": "stage show",
+   "blurb": "Pencil in a Thursday-evening stage show at Elchuk Family Musical Light Show, Port Hope.",
+   "also": [
+    "2026-12-11",
+    "2026-12-12"
+   ]
+  },
+  {
+   "title": "RED A Big Bad Wolf Panto NAUGHTY",
+   "date": "2026-12-10",
+   "time": "19:30",
+   "place": "Cameco Capitol Arts Centre, Port Hope",
+   "town": "Port Hope",
+   "type": "stage show",
+   "blurb": "Come along to a Thursday-evening stage show at Cameco Capitol Arts Centre, Port Hope.",
+   "also": [
+    "2026-12-11",
+    "2026-12-12"
+   ]
+  },
+  {
    "title": "Clark’s Christmas Market",
    "date": "2026-12-11",
    "time": "13:00",
@@ -149,7 +113,8 @@
    "type": "market",
    "blurb": "Join neighbours for a Friday-afternoon market at Clark Blossoms, Port Hope.",
    "also": [
-    "2026-12-12"
+    "2026-12-12",
+    "2026-12-13"
    ]
   },
   {
@@ -295,6 +260,34 @@
    "town": "Cobourg",
    "type": "live music event",
    "blurb": "Pencil in a Saturday-afternoon live music event at Trinity United Church, Cobourg."
+  },
+  {
+   "title": "Community Pancake Breakfast with Santa",
+   "date": "2026-12-13",
+   "time": "09:00",
+   "place": "YMCA Northumberland, Cobourg",
+   "town": "Cobourg",
+   "type": "food and drink gathering",
+   "blurb": "Come along to a Sunday-morning food and drink gathering at YMCA Northumberland, Cobourg."
+  },
+  {
+   "title": "Lunch with Santa and Mrs. Claus",
+   "date": "2026-12-13",
+   "time": "12:00",
+   "place": "Boston Pizza, Cobourg",
+   "town": "Cobourg",
+   "type": "food and drink gathering",
+   "blurb": "Join neighbours for a Sunday-afternoon food and drink gathering at Boston Pizza, Cobourg.",
+   "highlight": true
+  },
+  {
+   "title": "A Touch of Christmas",
+   "date": "2026-12-13",
+   "time": "12:00",
+   "place": "Baltimore Valley Garden Centre, Cobourg",
+   "town": "Cobourg",
+   "type": "hands-on workshop",
+   "blurb": "A Sunday-afternoon hands-on workshop at Baltimore Valley Garden Centre, Cobourg."
   },
   {
    "title": "John McDermott - Family Christmas",
