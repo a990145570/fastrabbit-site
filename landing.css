@@ -1,0 +1,75 @@
+:root {
+  color-scheme: dark;
+  background: #020e19;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  min-height: 100svh;
+  display: grid;
+  place-items: center;
+}
+
+.artwork {
+  position: relative;
+  width: min(100%, calc(100vh * 1672 / 941));
+  width: min(100%, calc(100svh * 1672 / 941));
+}
+
+.blueprint { display: block; width: 100%; height: auto; }
+
+/* Only the photograph in the upper panel changes during playback. */
+.aviator {
+  position: absolute;
+  left: 44.7%;
+  top: 10.38%;
+  width: 29.74%;
+  height: 31.48%;
+  object-fit: cover;
+  pointer-events: none;
+  clip-path: polygon(0 0, 95.4% 0, 100% 7.6%, 100% 92.3%, 95.4% 100%, 8% 100%, 5% 95.5%, 0 95.5%);
+  mask-image: linear-gradient(to right, transparent, black 16%);
+  opacity: 0;
+  transition: opacity 240ms linear;
+}
+
+.aviator.playing { opacity: 1; }
+
+.rabbit-run-lane {
+  --rabbit-width: clamp(54px, 5.8vw, 100px);
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: max(1.8svh, env(safe-area-inset-bottom));
+  height: var(--rabbit-width);
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.rr-track {
+  position: absolute;
+  left: calc(-1 * var(--rabbit-width));
+  bottom: 0;
+  width: calc(100% + var(--rabbit-width));
+  visibility: hidden;
+}
+
+.rr-track.crossing { visibility: visible; animation: rr-cross 3.63s linear both; }
+.rr-runner { display: block; width: var(--rabbit-width); line-height: 0; }
+.rr-runner svg { display: block; width: 100%; height: auto; }
+.rr-frame { opacity: 0; }
+.crossing .rr-frame { animation: rr-frame .54s steps(1, end) infinite; }
+.crossing .rr-f2 { animation-delay: -.45s; }
+.crossing .rr-f3 { animation-delay: -.36s; }
+.crossing .rr-f4 { animation-delay: -.27s; }
+.crossing .rr-f5 { animation-delay: -.18s; }
+.crossing .rr-f6 { animation-delay: -.09s; }
+.crossing .rr-sit { animation: none; }
+@keyframes rr-frame { 0% { opacity: 1; } 16.6667%, 100% { opacity: 0; } }
+@keyframes rr-cross { from { transform: translateX(0); } to { transform: translateX(100%); } }
+
+@media (max-width: 720px) { .rr-track.crossing { animation-duration: 2.475s; } }
+@media (prefers-reduced-motion: reduce) { .aviator, .rabbit-run-lane { display: none; } }
